@@ -1,0 +1,49 @@
+h1{
+    text-align: center;
+    font-family: Parisienne;
+    font-size: 40px;
+}
+h2{
+    font-family: cursive;
+}
+
+h3{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    font-family: caveat;
+    font-size: 30px;
+    
+}
+h4{
+    text-align: center;
+    background-color: darkblue;
+}
+
+.navbar{
+        position: relative ;
+        padding: 15px 20px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 60px;
+        backdrop-filter: blur(15px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+        border: 0.5px solid #ccc;
+}
+
+.div{
+     background-size: ;
+     box-shadow: 20px 20px 10px gray;
+     animation: slider 10s linear infinite;
+}
+
+@keyframes slider{
+                  0%{background-image: url(./images/whatsapp/1.jpeg);}
+                  20%{background-image: url(./images/whatsapp/2.jpeg);}
+                  40%{background-image: url(./images/whatsapp/3.jpeg);}
+                  60%{background-image: url(./images/whatsapp/5.jpeg);}
+                  75%{background-image: url(./images/whatsapp/6.jpeg);}
+                  85%{background-image: url(./images/whatsapp/7.jpeg);}
+                  100%{background-image: url(./images/whatsapp/4.2.jpeg);}
+}
